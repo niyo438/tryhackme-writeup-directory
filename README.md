@@ -1,0 +1,1 @@
+# tryhackme-writeup-directory
